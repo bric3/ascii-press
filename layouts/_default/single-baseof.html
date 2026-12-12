@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ .Site.Language.Locale }}">
+<html lang="{{ partial "language-locale.html" .Site }}">
     {{ block "head" . }}{{ end }}
     <body class="{{if .Draft}}draft{{end}}">
     {{ partial "sidebar.html" . }}

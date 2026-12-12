@@ -1,0 +1,7 @@
+{{- $locale := "" -}}
+{{- if ge hugo.Version "0.158.0" -}}
+    {{- $locale = .Language.Locale -}}
+{{- else -}}
+    {{- $locale = .LanguageCode -}}
+{{- end -}}
+{{- return $locale -}}
